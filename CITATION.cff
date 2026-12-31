@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reflected XSS Scanner"
+abstract: "A Python script (or use any programming language) that can perform basic security checks on a given web application URL. The script should check for the presence of XSS and SQL Injection vulnerabilities."
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/Reflected-XSS-Scanner"
+url: "https://github.com/DSKPutra/Reflected-XSS-Scanner"
